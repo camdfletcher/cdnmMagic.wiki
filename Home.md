@@ -5,7 +5,7 @@ Here is the home for _all_ documentation related to the plugin and it's API
 
 ### Pages ✍️ 
 1. [Plugin setup and introduction](https://github.com/codenameflip/cdnmMagic/wiki)
-2. [Basic components of the API](https://github.com/codenameflip/cdnmMagic/wiki/Components)
+2. [Components of the API](https://github.com/codenameflip/cdnmMagic/wiki/Components)
 3. [Creating custom MagicItems](https://github.com/codenameflip/cdnmMagic/wiki)
 4. [Creating custom spells/potions/_(insert your magic item here)_](https://github.com/codenameflip/cdnmMagic/wiki)
 5. [Creating your own MagicRegistry](https://github.com/codenameflip/cdnmMagic/wiki)
