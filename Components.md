@@ -23,6 +23,7 @@ The default registry contains all the pre-packaged test spells and potions, if y
 </pre>
 
 ## Example implementation 📦 
+> Note: Be sure to read the documentation for each of these components within the plugin for a deeper understanding of what each function of the class is for.
 
 ### IMagicRegistry
 ```java
