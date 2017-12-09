@@ -23,7 +23,6 @@ The default registry contains all the pre-packaged test spells and potions, if y
 </pre>
 
 ## Example implementation 📦 
-For a more in-depth walkthrough of each component be sure to locate the specific wiki page referencing this functionality of the API
 
 ### IMagicRegistry
 ```java
