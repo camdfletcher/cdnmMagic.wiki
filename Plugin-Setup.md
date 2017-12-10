@@ -15,3 +15,5 @@ Make sure the plugin is **LOADED** on the server before yours, to accomplish thi
 ### What do I do with the plugin? 🤔 
 
 The plugin is shipped with a few built in items for testing purposes; they're not designed to be used out of the box. It's HIGHLY recommended that you implement your own items into the game using the API.
+
+You can access these items using `/giveMagicItem (player) (item id) (amount)`
